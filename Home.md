@@ -1,1 +1,5 @@
 Welcome to the Gamestm wiki!
+In this project we will be using Xamarin for coding and development. 
+Our objective is to create a program for a Pharmacy in Hawthorn which wants to move on from paper based data insertion.
+.CSV is a particular file type used in Excel documents so Its a file type we'll need to produce in the program.
+
