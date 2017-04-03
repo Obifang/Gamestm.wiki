@@ -1,1 +1,1 @@
-[[Images/prototype.png]]
+[[Images/p1.png]]
