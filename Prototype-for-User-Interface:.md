@@ -4,4 +4,4 @@ These Images are rough drawings for what the user interface can potentially look
 [[https://github.com/Obifang/Gamestm/blob/master/p1.JPG]]
 
 * In the next image these are the pop down tabs with simple options to choose from such as saving documents and what to insert into the document. I wanted the editing of a document to look like Microsoft word so that it is familiar to users. 
-[[https://github.com/Obifang/Gamestm/blob/master/p1.JPG]]
+[[https://github.com/Obifang/Gamestm/blob/master/p2.JPG]]
