@@ -7,3 +7,7 @@ These Images are rough drawings for what the user interface can potentially look
 [[https://github.com/Obifang/Gamestm/blob/master/p2.JPG]]
 
 * I'm using absolute links for these images at the moment. I should be able to change them eventually.
+
+[[https://github.com/Obifang/Gamestm/blob/master/tests/test%20state.png]]
+
+* Unfortunately this is as far as we got with the C# version of our program and once we added the database it worked better because it wasn't being used.
