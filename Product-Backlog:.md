@@ -1,4 +1,4 @@
-[[https://github.com/Obifang/Gamestm/blob/master/product backlog table.JPG]]
+[[https://github.com/Obifang/Gamestm/blob/master/product%20backlog%20table.png]]
 
 
 
